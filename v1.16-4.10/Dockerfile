@@ -29,7 +29,7 @@
 
 # Base digest is pinned and kept fresh by .github/workflows/auto-update-bci.yaml
 # (daily PR on drift) — do not hand-edit the digest.
-FROM registry.suse.com/bci/bci-base@sha256:f24a0384b05dd50460748b493477e7358cc1fc0c20da1304b623dbe21b543413 AS base
+FROM registry.suse.com/bci/bci-base@sha256:fed23011e595418cdaeec77d697a04d738905eb8703d4eea5ad2d265c9da4755 AS base
 
 # Strict mode in every RUN so missing packages or failing gem installs
 # break the build immediately instead of producing a hollow image.
